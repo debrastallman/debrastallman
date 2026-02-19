@@ -22,9 +22,7 @@ I specialize in **Open Source Intelligence (OSINT)** and digital forensics. My w
 ----------
 
 ### 📬 Establish Contact
-    
--   **Signal:** `[debrastallman.69]`
-    
+        
 -   **Twitter/X:** `[@DebraStallman]`
     
 
